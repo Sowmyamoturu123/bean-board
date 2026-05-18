@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | Premium Coffee Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar - Transparent with Sign In Button -->
+    <nav id="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-coffee logo-icon"></i>
+            Brew & Bean
+        </a>
+        
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">Menu</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+                <li><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="signin-btn">Sign In</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <!-- Coffee cup image with transparent background -->
+                <img src="Assets/Brew & Bean.png" alt="Premium Coffee Cup" class="coffee-cup">
+            </div>
+            
+            <div class="hero-right">
+                <h1>Brewing Moments, One Cup at a Time</h1>
+                <p>At Brew & Bean, coffee is more than a drink _ it’s a feeling. We brew with care, serve with warmth, and create moments worth savoring, one cup at a time.</p>
+                <button class="cta-button" id="visitButton">
+                    <span>Visit Now</span>
+                    <i class="fas fa-arrow-right button-icon"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Us Modal -->
+    <div class="modal-overlay" id="visitModalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Welcome to Brew & Bean!</h2>
+                <button class="modal-close" id="visitModalClose">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <h3>Thank you for your interest!</h3>
+                <p>This is a demo landing page for Brew & Bean Coffee Shop. In a real implementation, this would redirect you to our location page or online ordering system.</p>
+                
+                <p>Visit us at our flagship store:</p>
+                
+                <div class="modal-features">
+                    <div class="modal-feature">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Coffee Street</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Open 7am-9pm</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-wifi"></i>
+                        <span>Free Wi-Fi</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-parking"></i>
+                        <span>Parking Available</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="modal-button" id="visitModalButton">Got It!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Modal - Only 2 Coffees -->
+    <div class="modal-overlay" id="menuModalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Our Premium Coffee Selection</h2>
+                <button class="modal-close" id="menuModalClose">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <h3>Signature Indian Coffees</h3>
+                <p>Handcrafted with authentic Indian coffee beans sourced from the finest plantations.</p>
+                
+                <!-- Compact Coffee Grid - Only 2 Coffees -->
+                <div class="coffee-grid">
+                    <!-- Coffee 1 -->
+                    <div class="coffee-item">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Filter Coffee" class="coffee-img">
+                        <div class="coffee-details">
+                            <h4 class="coffee-name">South Indian Filter Coffee</h4>
+                            <p class="coffee-desc">Traditional decoction coffee made with fresh ground coffee beans, served in a stainless steel tumbler and dabarah.</p>
+                            <div class="coffee-price">
+                                <span class="price-currency">₹</span>120
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Coffee 2 -->
+                    <div class="coffee-item">
+                        <img src="https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Cardamom Coffee" class="coffee-img">
+                        <div class="coffee-details">
+                            <h4 class="coffee-name">Cardamom Spiced Coffee</h4>
+                            <p class="coffee-desc">Rich coffee infused with freshly ground cardamom, giving it a unique aromatic flavor and warmth.</p>
+                            <div class="coffee-price">
+                                <span class="price-currency">₹</span>150
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-features">
+                    <div class="modal-feature">
+                        <i class="fas fa-seedling"></i>
+                        <span>100% Indian Beans</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-recycle"></i>
+                        <span>Eco-Friendly Cups</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-bread-slice"></i>
+                        <span>Fresh Indian Snacks</span>
+                    </div>
+                    <div class="modal-feature">
+                        <i class="fas fa-leaf"></i>
+                        <span>Plant-Based Milk</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="modal-button" id="menuModalButton">Close Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
